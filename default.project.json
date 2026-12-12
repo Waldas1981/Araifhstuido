@@ -1,0 +1,24 @@
+{
+  "name": "Tower Defence Starter",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Main.server.lua": {
+        "$path": "src/ServerScriptService/Main.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Main.client.lua": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/Main.client.lua"
+        }
+      }
+    }
+  }
+}
